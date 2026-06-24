@@ -13,7 +13,7 @@ body {
 }
 
 .label {
-  display: none;
+  display: block;
   font-size: 22px;
   font-weight: bold;
   margin-bottom: 16px;
@@ -48,9 +48,6 @@ body {
 }
 
 @media (min-width: 420px) {
-  .label-pequena { display: none; }
-  .label-media { display: block; }
-
   .galeria {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -59,9 +56,6 @@ body {
 }
 
 @media (min-width: 680px) {
-  .label-media { display: none; }
-  .label-grande { display: block; }
-
   .galeria {
     grid-template-columns: 1fr 1fr 1fr;
   }
